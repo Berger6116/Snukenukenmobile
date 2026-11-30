@@ -43,6 +43,7 @@ func desactivar() -> void:
 
 func _al_chocar(body: Node) -> void:
 	if body.is_in_group("Enemigo"):
+		if body is CavernosoCueva: body.desactivar_cueva()
 		#La siguiente linea elimina al sapo por completo siempre que el StaticBody de su cueva esté en el grupo "Enemigo"
 		#body.get_parent().get_parent().queue_free()
 		#La siguiente linea desactiva al sapo pero no lo elimina.
