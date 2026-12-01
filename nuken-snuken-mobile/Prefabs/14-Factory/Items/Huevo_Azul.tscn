@@ -39,20 +39,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_flxwn")
 
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_nk51n"]
-noise_type = 2
-seed = 8
-frequency = 0.0706
-fractal_gain = -0.165
-cellular_return_type = 0
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8csc5"]
-noise = SubResource("FastNoiseLite_nk51n")
-in_3d_space = true
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yjflu"]
 albedo_color = Color(0.22745098, 0.32941177, 1, 1)
-albedo_texture = SubResource("NoiseTexture2D_8csc5")
 metallic = 0.41
 
 [sub_resource type="Animation" id="Animation_yqod1"]

@@ -40,34 +40,15 @@ metadata/_custom_type_script = "uid://c28f7ek8vh824"
 script = ExtResource("7_o7isk")
 metadata/_custom_type_script = "uid://cebsh14pskn4b"
 
-[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fjjej"]
-inherit_velocity_ratio = 10.1
-spread = 180.0
-initial_velocity_min = 5.0
-initial_velocity_max = 10.0
-scale_min = 0.5
-scale_max = 3.0
-turbulence_enabled = true
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7in7u"]
-albedo_color = Color(0.007843138, 1, 0.019607844, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_5csxi"]
-material = SubResource("StandardMaterial3D_7in7u")
-size = Vector3(0.1, 0.1, 0.1)
-
-[sub_resource type="Skin" id="Skin_w6p30"]
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_bsbiv"]
 size = Vector3(3, 2.3, 4)
 
-[node name="CavernosoComp" type="Node3D" unique_id=383930312 node_paths=PackedStringArray("modelo3D", "punto_cueva", "punto_salida", "particulas_ataque", "hitbox_ataque", "lengua_ataque", "sfx_salto", "sfx_ataque")]
+[node name="CavernosoComp" type="Node3D" unique_id=383930312 node_paths=PackedStringArray("modelo3D", "punto_cueva", "punto_salida", "hitbox_ataque", "lengua_ataque", "sfx_salto", "sfx_ataque")]
 script = ExtResource("1_3ik80")
 modelo3D = NodePath("cavernosoBody")
 punto_cueva = NodePath("PuntoCueva")
 punto_salida = NodePath("PuntoSalida")
 duracion_salto = 0.3
-particulas_ataque = NodePath("ParticulasAtaque")
 hitbox_ataque = NodePath("ZonaDanioBox")
 lengua_ataque = NodePath("lengua")
 tiempo_aviso_ataque = 1.0
@@ -86,19 +67,6 @@ script = ExtResource("2_f11po")
 actor = NodePath("..")
 intervalo_rutina = 2.0
 rutina = Array[ExtResource("3_pfo7d")]([SubResource("Resource_n82bd"), SubResource("Resource_cppem"), SubResource("Resource_yxtdj"), SubResource("Resource_ug8v2"), SubResource("Resource_b5mbv"), SubResource("Resource_ikuny")])
-
-[node name="ParticulasAtaque" type="GPUParticles3D" parent="." unique_id=2040391359]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
-emitting = false
-amount = 50
-sub_emitter = NodePath(".")
-one_shot = true
-preprocess = 0.98
-explosiveness = 1.0
-randomness = 0.03
-process_material = SubResource("ParticleProcessMaterial_fjjej")
-draw_pass_1 = SubResource("BoxMesh_5csxi")
-draw_skin = SubResource("Skin_w6p30")
 
 [node name="SFXAtaque" type="AudioStreamPlayer3D" parent="." unique_id=82332020]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)

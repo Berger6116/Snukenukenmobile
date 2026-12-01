@@ -2,11 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://di7lf7v21ktn8" path="res://Prefabs/04-Terrains/Obstaculos/model-rocadoble.tscn" id="1_abv61"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_yc8k4"]
-size = Vector3(4, 3.8, 6.6)
-
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_rocadoble"]
 size = Vector3(3.6, 1.8, 1.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yc8k4"]
+size = Vector3(4, 3.8, 6.6)
 
 [node name="RocaDoble" type="StaticBody3D" unique_id=1596900894]
 

@@ -2,11 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://8u5vjo3gfupt" path="res://Prefabs/04-Terrains/Obstaculos/model-roca.tscn" id="1_fvphp"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_abv61"]
-size = Vector3(2, 1.8000001, 2)
-
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_roca"]
 size = Vector3(1.8, 1.6, 1.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_abv61"]
+size = Vector3(2, 1.8000001, 2)
 
 [node name="RocaSimple" type="StaticBody3D" unique_id=1304804152]
 

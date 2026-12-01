@@ -44,6 +44,8 @@ var _powerup_idx: int = 0
 
 
 func _ready() -> void:
+	btn_continuar_ad.disabled = false
+	
 	_skin_keys = MetaProgression.CATALOGO_SKINS.keys()
 	_skin_idx = maxi(0, _skin_keys.find(MetaProgression.skin_equipada))
 
