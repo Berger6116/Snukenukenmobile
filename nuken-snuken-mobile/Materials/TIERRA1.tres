@@ -15,6 +15,7 @@ noise = SubResource("FastNoiseLite_nu1x1")
 
 [resource]
 albedo_color = Color(0.2887085, 0.17222005, 0.012410225, 1)
+metallic_specular = 0.28
 roughness_texture = SubResource("NoiseTexture2D_sahep")
 emission_energy_multiplier = 0.9
 emission_on_uv2 = true
