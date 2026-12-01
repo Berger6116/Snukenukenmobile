@@ -189,7 +189,7 @@ metadata/_edit_group_ = true
 [node name="Huevo_Azul" parent="SpawnPosHuevos/Azules/Azul-1" unique_id=253426109 instance=ExtResource("8_k8vqt")]
 
 [node name="Azul-2" type="Node3D" parent="SpawnPosHuevos/Azules" unique_id=2133138346]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.915298, 0, 7.680752)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.915298, 0, 7.680752)
 metadata/_edit_group_ = true
 
 [node name="Huevo_Azul" parent="SpawnPosHuevos/Azules/Azul-2" unique_id=2036630728 instance=ExtResource("8_k8vqt")]
@@ -247,7 +247,7 @@ metadata/_edit_group_ = true
 [node name="Huevo_Marron" parent="SpawnPosHuevos/Marrones/Marron-2" unique_id=1477671331 instance=ExtResource("10_pvn04")]
 
 [node name="Marron-3" type="Node3D" parent="SpawnPosHuevos/Marrones" unique_id=799086622]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.892281, 0, -1.3787408)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8922806, 0, -5.378741)
 metadata/_edit_group_ = true
 
 [node name="Huevo_Marron" parent="SpawnPosHuevos/Marrones/Marron-3" unique_id=269944943 instance=ExtResource("10_pvn04")]
@@ -267,32 +267,69 @@ script = ExtResource("11_54hec")
 [node name="chicos" type="Node3D" parent="Sapos" unique_id=1817206016]
 
 [node name="CavernosoCueva2" parent="Sapos/chicos" unique_id=1183458918 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -1, 24)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -3, 22.9)
 intervalo = 2.2
 tipo_de_sapo = "Giratorio"
+metadata/_edit_group_ = true
+
+[node name="ZonaDanioBox" parent="Sapos/chicos/CavernosoCueva2/CavernosoComp" parent_id_path=PackedInt32Array(1183458918, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050002, 0, 0, 0, 3.7421994, 0, 0, 0, 7.0840006, 0, 2.9, -4.5)
+
+[node name="lengua" parent="Sapos/chicos/CavernosoCueva2/CavernosoComp" parent_id_path=PackedInt32Array(1183458918, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-5.9534127e-08, -4.1176604e-10, 1, 0.33982354, 1.1913462, 1.2058053e-08, -1.2682397, 0.31922, -4.371139e-08, 0, 3.6000001, -2)
 
 [node name="CavernosoCueva" parent="Sapos/chicos" unique_id=1644780922 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.9, -23)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12, -2.9, -23)
 intervalo = 1.5
 tipo_de_sapo = "Giratorio"
 
+[node name="ZonaDanioBox" parent="Sapos/chicos/CavernosoCueva/CavernosoComp" parent_id_path=PackedInt32Array(1644780922, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050002, 0, 0, 0, 3.7421994, 0, 0, 0, 7.0840006, 0, 2.9, -4.5)
+
+[node name="lengua" parent="Sapos/chicos/CavernosoCueva/CavernosoComp" parent_id_path=PackedInt32Array(1644780922, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-6.6961206e-08, -2.644947e-08, 1, 0.33982357, 1.1913462, 3.3913754e-08, -1.2682397, 0.31922004, -4.371139e-08, 0, 3.6000001, -2)
+
 [node name="CavernosoCueva4" parent="Sapos/chicos" unique_id=731207622 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, -1.1, -14)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.1, -3.1, -14.9)
 intervalo = 2.4
 tipo_de_sapo = "Giratorio"
 
+[node name="ZonaDanioBox" parent="Sapos/chicos/CavernosoCueva4/CavernosoComp" parent_id_path=PackedInt32Array(731207622, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050002, 0, 0, 0, 3.7421994, 0, 0, 0, 7.0840006, 0, 3.7, -4.5)
+
+[node name="lengua" parent="Sapos/chicos/CavernosoCueva4/CavernosoComp" parent_id_path=PackedInt32Array(731207622, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-5.9534127e-08, -4.1176604e-10, 1, 0.33982354, 1.1913462, 1.2058053e-08, -1.2682397, 0.31922, -4.371139e-08, 0, 3.6000001, -2)
+
 [node name="CavernosoCueva6" parent="Sapos/chicos" unique_id=406735236 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -1, -5.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, -3, -4.9)
 intervalo = 2.5
 
+[node name="ZonaDanioBox" parent="Sapos/chicos/CavernosoCueva6/CavernosoComp" parent_id_path=PackedInt32Array(406735236, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050002, 0, 0, 0, 3.7421994, 0, 0, 0, 7.0840006, 0, 3.8, -4.4999995)
+
+[node name="lengua" parent="Sapos/chicos/CavernosoCueva6/CavernosoComp" parent_id_path=PackedInt32Array(406735236, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-5.9534127e-08, -4.1176604e-10, 1, 0.33982354, 1.1913462, 1.2058053e-08, -1.2682397, 0.31922, -4.371139e-08, 0, 3.6000001, -2)
+
 [node name="CavernosoCueva7" parent="Sapos/chicos" unique_id=894980560 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, -1, 5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, -3, 5)
 intervalo = 1.8
 
+[node name="ZonaDanioBox" parent="Sapos/chicos/CavernosoCueva7/CavernosoComp" parent_id_path=PackedInt32Array(894980560, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050002, 0, 0, 0, 3.7421994, 0, 0, 0, 7.0840006, 0, 3.9, -4.5)
+
+[node name="lengua" parent="Sapos/chicos/CavernosoCueva7/CavernosoComp" parent_id_path=PackedInt32Array(894980560, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-5.9534127e-08, -4.1176604e-10, 1, 0.33982354, 1.1913462, 1.2058053e-08, -1.2682397, 0.31922, -4.371139e-08, 0, 3.6000001, -2)
+
 [node name="CavernosoCueva9" parent="Sapos/chicos" unique_id=1978544194 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35, -1, 5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36, -3, 6.9)
 intervalo = 2.1
 tipo_de_sapo = "Giratorio"
+
+[node name="ZonaDanioBox" parent="Sapos/chicos/CavernosoCueva9/CavernosoComp" parent_id_path=PackedInt32Array(1978544194, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050002, 0, 0, 0, 3.7421994, 0, 0, 0, 7.0840006, 0, 3.9, -4.5)
+
+[node name="lengua" parent="Sapos/chicos/CavernosoCueva9/CavernosoComp" parent_id_path=PackedInt32Array(1978544194, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-5.9534127e-08, -4.1176604e-10, 1, 0.33982354, 1.1913462, 1.2058053e-08, -1.2682397, 0.31922, -4.371139e-08, 0, 3.6000001, -2)
 
 [node name="Grandes" type="Node3D" parent="Sapos" unique_id=1096822488]
 
@@ -307,12 +344,24 @@ intervalo = 5.1
 [node name="Medianos" type="Node3D" parent="Sapos" unique_id=1982579858]
 
 [node name="CavernosoCueva11" parent="Sapos/Medianos" unique_id=1229148638 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 27, -1.6, -15.5)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 27, -4.6, -14.4)
 intervalo = 3.2
 
+[node name="ZonaDanioBox" parent="Sapos/Medianos/CavernosoCueva11/CavernosoComp" parent_id_path=PackedInt32Array(1229148638, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050003, 0, 0, 0, 3.7421997, 0, 0, 0, 7.084001, 0, 3.2333333, -4.5)
+
+[node name="lengua" parent="Sapos/Medianos/CavernosoCueva11/CavernosoComp" parent_id_path=PackedInt32Array(1229148638, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-5.9534127e-08, -4.1176823e-10, 1, 0.33982357, 1.1913462, 1.2058057e-08, -1.2682397, 0.31922004, -4.371139e-08, 0, 3.6000001, -2)
+
 [node name="CavernosoCueva12" parent="Sapos/Medianos" unique_id=426134550 instance=ExtResource("12_vsdiq")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 31, -1.5, 10.6)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 31, -4.5, 11.6)
 intervalo = 2.8
+
+[node name="ZonaDanioBox" parent="Sapos/Medianos/CavernosoCueva12/CavernosoComp" parent_id_path=PackedInt32Array(426134550, 383930312) index="6" unique_id=1445355986]
+transform = Transform3D(1.7050003, 0, 0, 0, 3.7421997, 0, 0, 0, 7.084001, 0, 3.2333333, -4.5)
+
+[node name="lengua" parent="Sapos/Medianos/CavernosoCueva12/CavernosoComp" parent_id_path=PackedInt32Array(426134550, 383930312) index="8" unique_id=1827733580]
+transform = Transform3D(-5.9534127e-08, -4.1176823e-10, 1, 0.33982357, 1.1913462, 1.2058057e-08, -1.2682397, 0.31922004, -4.371139e-08, 0, 3.6000001, -2)
 
 [node name="Trampas" type="Node3D" parent="." unique_id=145056067]
 
@@ -332,10 +381,6 @@ danio = 5
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 29)
 danio = 5
 
-[node name="Trampa6" parent="Trampas" unique_id=1501055061 instance=ExtResource("13_lv4y1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 26)
-danio = 5
-
 [node name="Trampa7" parent="Trampas" unique_id=922242683 instance=ExtResource("13_lv4y1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 28)
 danio = 5
@@ -350,6 +395,10 @@ danio = 5
 
 [node name="Trampa19" parent="Trampas" unique_id=58281319 instance=ExtResource("13_lv4y1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -10)
+danio = 5
+
+[node name="Trampa35" parent="Trampas" unique_id=1562202912 instance=ExtResource("13_lv4y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -20.1)
 danio = 5
 
 [node name="Trampa25" parent="Trampas" unique_id=1062840504 instance=ExtResource("13_lv4y1")]
@@ -393,7 +442,19 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -32)
 danio = 5
 
 [node name="Trampa26" parent="Trampas" unique_id=1301782935 instance=ExtResource("13_lv4y1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38, 0, 22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.999999, 0, 22.1)
+danio = 5
+
+[node name="Trampa32" parent="Trampas" unique_id=752034954 instance=ExtResource("13_lv4y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.8, 0, 10.5)
+danio = 5
+
+[node name="Trampa33" parent="Trampas" unique_id=1510395706 instance=ExtResource("13_lv4y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.6, 0, -10.4)
+danio = 5
+
+[node name="Trampa34" parent="Trampas" unique_id=1363213563 instance=ExtResource("13_lv4y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.1, 0, -15.5)
 danio = 5
 
 [node name="Trampa29" parent="Trampas" unique_id=2077666997 instance=ExtResource("13_lv4y1")]
@@ -437,7 +498,7 @@ transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70
 danio = 5
 
 [node name="Trampa16" parent="Trampas" unique_id=616088999 instance=ExtResource("13_lv4y1")]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 30.992893, 0, 27.707108)
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 13.892893, 0, 26.107107)
 danio = 5
 
 [node name="Map2" parent="." unique_id=1978041017 instance=ExtResource("15_bi0sp")]
@@ -476,3 +537,28 @@ action = "shoot_1"
 
 [node name="Cueva" parent="." unique_id=290491093 instance=ExtResource("20_j1l57")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39, 0, 33)
+
+[editable path="Sapos/chicos/CavernosoCueva2"]
+[editable path="Sapos/chicos/CavernosoCueva2/CavernosoComp"]
+[editable path="Sapos/chicos/CavernosoCueva2/CavernosoComp/cavernosoBody"]
+[editable path="Sapos/chicos/CavernosoCueva"]
+[editable path="Sapos/chicos/CavernosoCueva/CavernosoComp"]
+[editable path="Sapos/chicos/CavernosoCueva/CavernosoComp/cavernosoBody"]
+[editable path="Sapos/chicos/CavernosoCueva4"]
+[editable path="Sapos/chicos/CavernosoCueva4/CavernosoComp"]
+[editable path="Sapos/chicos/CavernosoCueva4/CavernosoComp/cavernosoBody"]
+[editable path="Sapos/chicos/CavernosoCueva6"]
+[editable path="Sapos/chicos/CavernosoCueva6/CavernosoComp"]
+[editable path="Sapos/chicos/CavernosoCueva6/CavernosoComp/cavernosoBody"]
+[editable path="Sapos/chicos/CavernosoCueva7"]
+[editable path="Sapos/chicos/CavernosoCueva7/CavernosoComp"]
+[editable path="Sapos/chicos/CavernosoCueva7/CavernosoComp/cavernosoBody"]
+[editable path="Sapos/chicos/CavernosoCueva9"]
+[editable path="Sapos/chicos/CavernosoCueva9/CavernosoComp"]
+[editable path="Sapos/chicos/CavernosoCueva9/CavernosoComp/cavernosoBody"]
+[editable path="Sapos/Medianos/CavernosoCueva11"]
+[editable path="Sapos/Medianos/CavernosoCueva11/CavernosoComp"]
+[editable path="Sapos/Medianos/CavernosoCueva11/CavernosoComp/cavernosoBody"]
+[editable path="Sapos/Medianos/CavernosoCueva12"]
+[editable path="Sapos/Medianos/CavernosoCueva12/CavernosoComp"]
+[editable path="Sapos/Medianos/CavernosoCueva12/CavernosoComp/cavernosoBody"]

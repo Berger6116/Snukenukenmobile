@@ -34,13 +34,14 @@ signal escondio
 		intervalo = value
 		if controladorcom != null:
 			controladorcom.intervalo_rutina = intervalo
-@onready var controladorcom = $ControladorComandos
+@onready var controladorcom : ControladorComandos = $ControladorComandos
 @export_enum("Normal", "Giratorio") var tipo_de_sapo:String = "Normal":
 	set(value):
 		tipo_de_sapo = value
 		if controladorcom != null:
 			controladorcom.tipo_de_sapo = tipo_de_sapo
 			controladorcom.configurar_rutina()
+@export var puede_revivir : bool =true
 
 var posicion_cueva: Vector3
 var posicion_afuera: Vector3
@@ -288,5 +289,22 @@ func desactivar_ciclo() -> void:
 		await animation_player.animation_finished
 		if is_inside_tree():
 			visible = false
+		revivir_luego_de_un_tiempo(15)
+		
 	else:
 		esconderse()
+		
+func activar_ciclo():
+	_desactivado = false
+	_ciclo_token += 1
+	controladorcom.iniciar_ciclo()
+	if hitbox_ataque != null:
+		hitbox_ataque.monitoring = true
+	if is_inside_tree():
+		visible = true
+		
+func revivir_luego_de_un_tiempo(segundos:float=5):
+	await get_tree().create_timer(segundos).timeout
+	print("Revivir")
+	activar_ciclo()
+	pass

@@ -55,4 +55,5 @@ amount = 3
 process_material = SubResource("ParticleProcessMaterial_55d5d")
 draw_pass_1 = SubResource("SphereMesh_f5whk")
 
+[connection signal="area_entered" from="ZonaDanioSphere" to="." method="_on_zona_danio_sphere_area_entered"]
 [connection signal="body_entered" from="ZonaDanioSphere" to="." method="_al_chocar"]

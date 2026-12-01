@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://mhvta3v5gr7t" path="res://Prefabs/07-Areas3D/Zona_Danio_Box.tscn" id="10_yxmcx"]
 [ext_resource type="PackedScene" uid="uid://dkplrrg2k75x6" path="res://Prefabs/15-NPC/cavernoso_body.tscn" id="12_f11po"]
 [ext_resource type="PackedScene" uid="uid://bmq2cgww526gs" path="res://Prefabs/15-NPC/lengua.tscn" id="12_pfo7d"]
+[ext_resource type="Script" uid="uid://dg3uandpvtbxw" path="res://Prefabs/15-NPC/area_salud.gd" id="13_pfo7d"]
 
 [sub_resource type="Resource" id="Resource_n82bd"]
 script = ExtResource("4_eydlk")
@@ -56,6 +57,9 @@ material = SubResource("StandardMaterial3D_7in7u")
 size = Vector3(0.1, 0.1, 0.1)
 
 [sub_resource type="Skin" id="Skin_w6p30"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bsbiv"]
+size = Vector3(3, 2.3, 4)
 
 [node name="CavernosoComp" type="Node3D" unique_id=383930312 node_paths=PackedStringArray("modelo3D", "punto_cueva", "punto_salida", "particulas_ataque", "hitbox_ataque", "lengua_ataque", "sfx_salto", "sfx_ataque")]
 script = ExtResource("1_3ik80")
@@ -114,3 +118,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -1)
 
 [node name="lengua" parent="." unique_id=1827733580 instance=ExtResource("12_pfo7d")]
 transform = Transform3D(-5.739211e-08, -3.956164e-15, 1, -0.33982384, 1.191346, -1.1313338e-08, -1.2682396, -0.31922024, -4.222196e-08, 0, 3.6000001, -2)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1700406142 groups=["Enemigo"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+script = ExtResource("13_pfo7d")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=55663612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1500001, 0)
+shape = SubResource("BoxShape3D_bsbiv")
