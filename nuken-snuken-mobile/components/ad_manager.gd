@@ -229,7 +229,7 @@ func _mostrar_anuncio_simulado_editor(motivo: String) -> void:
 
 	get_tree().root.add_child(capa)
 
-	await get_tree().create_timer(0.6).timeout
+	await get_tree().create_timer(0.3).timeout
 
 	if is_instance_valid(capa):
 		capa.queue_free()
