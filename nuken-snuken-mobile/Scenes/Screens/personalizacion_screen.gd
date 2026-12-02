@@ -2,6 +2,7 @@
 extends Control
 class_name PersonalizacionScreen
 
+signal precargar_nivel_solicitada
 signal continuar_a_partida
 signal volver_a_menu
 
@@ -68,9 +69,21 @@ func _ready() -> void:
 	btn_volver.pressed.connect(func(): volver_a_menu.emit())
 	btn_continuar_ad.pressed.connect(_on_continuar_con_anuncio)
 
-	MetaProgression.diamantes_cambiaron.connect(func(_d): refrescar_ui())
+	MetaProgression.diamantes_cambiaron.connect(_on_diamantes_cambiaron)
 	MetaProgression.progreso_actualizado.connect(refrescar_ui)
 
+	refrescar_ui()
+
+
+func _exit_tree() -> void:
+	if is_instance_valid(MetaProgression):
+		if MetaProgression.diamantes_cambiaron.is_connected(_on_diamantes_cambiaron):
+			MetaProgression.diamantes_cambiaron.disconnect(_on_diamantes_cambiaron)
+		if MetaProgression.progreso_actualizado.is_connected(refrescar_ui):
+			MetaProgression.progreso_actualizado.disconnect(refrescar_ui)
+
+
+func _on_diamantes_cambiaron(_d: int) -> void:
 	refrescar_ui()
 
 
@@ -209,6 +222,9 @@ func _on_continuar_con_anuncio() -> void:
 
 	btn_continuar_ad.disabled = true
 	lbl_feedback.text = "Cargando anuncio para iniciar Nivel %d..." % MetaProgression.nivel_actual
+
+	# Iniciar carga en segundo plano del nivel mientras se descarga y reproduce el Ad
+	precargar_nivel_solicitada.emit()
 
 	print("[PERSONALIZACION] Solicitud de anuncio. Tiempo: ", inicio)
 

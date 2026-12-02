@@ -424,6 +424,10 @@ func _mostrar_panel_fin_partida(es_victoria: bool, mensaje_extra: String = "") -
 			_btn_ad_gratis_powerup.disabled = true
 			_btn_ad_x2_diamantes.disabled = true
 			_btn_saltar_o_menu.disabled = true
+			# Precargar el siguiente nivel en hilo secundario mientras corre el anuncio
+			var gm_pre := _obtener_game_manager()
+			if gm_pre and gm_pre.maquina_estados and gm_pre.maquina_estados.jugando_local and gm_pre.maquina_estados.jugando_local.has_method("precargar_nivel_en_segundo_plano"):
+				gm_pre.maquina_estados.jugando_local.precargar_nivel_en_segundo_plano(nivel + 1)
 			var ok := await AdManagerSingleton.create_reward_ad("Recompensa x2 Diamantes")
 			if not is_inside_tree():
 				return
