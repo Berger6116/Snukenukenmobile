@@ -82,10 +82,10 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
-size = Vector2(64, 42)
+size = Vector2(90, 90)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dtglo"]
-size = Vector2(62, 62)
+size = Vector2(90, 90)
 
 [node name="WorldMp" type="Node3D" unique_id=51318643]
 script = ExtResource("1_tl726")
@@ -439,24 +439,32 @@ libraries/ = SubResource("AnimationLibrary_sr2o4")
 autoplay = &"new_animation"
 
 [node name="VirtualJoystick" type="VirtualJoystick" parent="." unique_id=125898360]
-offset_left = 237.0
-offset_top = 442.0
-offset_right = 407.0
-offset_bottom = 612.0
+anchors_preset = -1
+offset_left = 50.0
+offset_top = 500.0
+offset_right = 240.0
+offset_bottom = 690.0
 action_left = &"move_left"
 action_right = &"move_right"
 action_up = &"move_forward"
 action_down = &"move_backward"
 
-[node name="correr" type="TouchScreenButton" parent="." unique_id=257074379]
-position = Vector2(1073, 633)
+[node name="Control" type="Control" parent="." unique_id=1679825230]
+layout_mode = 3
+offset_left = 1100.0
+offset_top = 500.0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="correr" type="TouchScreenButton" parent="Control" unique_id=257074379]
+position = Vector2(35, -95)
 texture_normal = ExtResource("15_garys")
 texture_pressed = ExtResource("16_t2to8")
 shape = SubResource("RectangleShape2D_u0ya7")
 action = "run"
 
-[node name="disparar" type="TouchScreenButton" parent="." unique_id=1892093097]
-position = Vector2(1164, 526)
+[node name="disparar" type="TouchScreenButton" parent="Control" unique_id=1892093097]
+position = Vector2(-126, 105)
 texture_normal = ExtResource("17_tl726")
 texture_pressed = ExtResource("18_pdhcf")
 shape = SubResource("RectangleShape2D_dtglo")
