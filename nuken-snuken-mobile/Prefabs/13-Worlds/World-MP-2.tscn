@@ -82,10 +82,10 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
-size = Vector2(64, 42)
+size = Vector2(80, 80)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dtglo"]
-size = Vector2(62, 62)
+size = Vector2(80, 80)
 
 [node name="WorldMp" type="Node3D" unique_id=51318643]
 script = ExtResource("1_tl726")
@@ -438,25 +438,53 @@ transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 16, 3
 libraries/ = SubResource("AnimationLibrary_sr2o4")
 autoplay = &"new_animation"
 
-[node name="VirtualJoystick" type="VirtualJoystick" parent="." unique_id=125898360]
-offset_left = 237.0
-offset_top = 442.0
-offset_right = 407.0
-offset_bottom = 612.0
+[node name="ControlesMoviles" type="Control" parent="." unique_id=152132972]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VirtualJoystick" type="VirtualJoystick" parent="ControlesMoviles" unique_id=125898360]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = -163.0
+offset_right = 131.0
+offset_bottom = -43.0
+grow_vertical = 0
 action_left = &"move_left"
 action_right = &"move_right"
 action_up = &"move_forward"
 action_down = &"move_backward"
 
-[node name="correr" type="TouchScreenButton" parent="." unique_id=257074379]
-position = Vector2(1073, 633)
+[node name="BotonesEspeciales" type="Control" parent="ControlesMoviles" unique_id=280804449]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+offset_right = -40.0
+offset_bottom = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="correr" type="TouchScreenButton" parent="ControlesMoviles/BotonesEspeciales" unique_id=257074379]
+position = Vector2(-248, -84)
 texture_normal = ExtResource("15_garys")
 texture_pressed = ExtResource("16_t2to8")
 shape = SubResource("RectangleShape2D_u0ya7")
 action = "run"
 
-[node name="disparar" type="TouchScreenButton" parent="." unique_id=1892093097]
-position = Vector2(1164, 526)
+[node name="disparar" type="TouchScreenButton" parent="ControlesMoviles/BotonesEspeciales" unique_id=1892093097]
+position = Vector2(-125, -252)
 texture_normal = ExtResource("17_tl726")
 texture_pressed = ExtResource("18_pdhcf")
 shape = SubResource("RectangleShape2D_dtglo")
