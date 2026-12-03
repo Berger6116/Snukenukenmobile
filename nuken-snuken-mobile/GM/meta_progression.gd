@@ -131,7 +131,12 @@ func obtener_meta_huevos(nivel: int = nivel_actual) -> int:
 
 func obtener_tiempo_limite(nivel: int = nivel_actual) -> float:
 	# Ejemplo: 60 segundos base + 10s por nivel adicional
-	return 60.0 + float(maxi(nivel, 1) - 1) * 10.0
+	if nivel < 4:
+		return 60.0 + float(maxi(nivel, 1) - 1) * 10.0
+	elif nivel < 7:
+		return 80.0 + float(maxi(nivel, 1) - 1) * 5.0
+	else:
+		return 95.0 + float(maxi(nivel, 1) - 1) * 1.0
 
 func obtener_vida_maxima() -> int:
 	return VIDA_BASE + (nivel_vida_maxima * VIDA_POR_NIVEL)

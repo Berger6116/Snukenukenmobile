@@ -361,7 +361,8 @@ horizontal_alignment = 1
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 17
-text = "Sumá diamantes extras y desbloquea Skins, Vida y PowerUps."
+text = "Sumá diamantes extras y desbloquea
+ Skins, Vida y PowerUps."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2

@@ -419,7 +419,7 @@ func _mostrar_panel_fin_partida(es_victoria: bool, mensaje_extra: String = "") -
 
 		_btn_ad_x2_diamantes.visible = true
 		_btn_ad_x2_diamantes.disabled = false
-		_btn_ad_x2_diamantes.text = "2) VER ANUNCIO PARA DESBLOQUEAR RECOMPENSA x2 (+%d DIAMANTES) -> NIVEL %d" % [diamantes_x2, nivel + 1]
+		_btn_ad_x2_diamantes.text = "2) VER ANUNCIO PARA RECOMPENSA x2 (+%d DIAMANTES) -> NIVEL %d" % [diamantes_x2, nivel + 1]
 		_btn_ad_x2_diamantes.pressed.connect(func():
 			var pw_ya_reclamado := _btn_ad_gratis_powerup.disabled
 			_btn_ad_gratis_powerup.disabled = true
