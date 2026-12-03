@@ -15,48 +15,6 @@
 [ext_resource type="Script" uid="uid://brg8voa8x6ldh" path="res://Scripts/camera_follow.gd" id="13_l00wd"]
 [ext_resource type="PackedScene" uid="uid://d26l4j8alk52q" path="res://Prefabs/04-Terrains/EnemySpots/Trampas/Trampa_1.tscn" id="13_p575e"]
 [ext_resource type="PackedScene" uid="uid://06side1gdd8k" path="res://Prefabs/13-Worlds/Maps/Map1.tscn" id="16_hd1w8"]
-[ext_resource type="Script" uid="uid://dr0pxy3kx633g" path="res://Prefabs/15-NPC/Commands/command.gd" id="16_vm3m4"]
-[ext_resource type="Script" uid="uid://mj5nsyscjucr" path="res://Prefabs/15-NPC/Commands/comando_emerger.gd" id="17_1npwu"]
-[ext_resource type="Script" uid="uid://dt57u64g2m08c" path="res://Prefabs/15-NPC/Commands/comando_esperar.gd" id="18_dpes1"]
-[ext_resource type="Script" uid="uid://c28f7ek8vh824" path="res://Prefabs/15-NPC/Commands/comando_atacar.gd" id="19_kas02"]
-[ext_resource type="Script" uid="uid://cebsh14pskn4b" path="res://Prefabs/15-NPC/Commands/comando_esconderse.gd" id="20_0qvfy"]
-
-[sub_resource type="Resource" id="Resource_5h3vw"]
-script = ExtResource("17_1npwu")
-metadata/_custom_type_script = "uid://mj5nsyscjucr"
-
-[sub_resource type="Resource" id="Resource_c7v4w"]
-script = ExtResource("18_dpes1")
-metadata/_custom_type_script = "uid://dt57u64g2m08c"
-
-[sub_resource type="Resource" id="Resource_130v5"]
-script = ExtResource("20_0qvfy")
-metadata/_custom_type_script = "uid://cebsh14pskn4b"
-
-[sub_resource type="Resource" id="Resource_q7soi"]
-script = ExtResource("18_dpes1")
-duracion = 0.5
-metadata/_custom_type_script = "uid://dt57u64g2m08c"
-
-[sub_resource type="Resource" id="Resource_0plm0"]
-script = ExtResource("17_1npwu")
-metadata/_custom_type_script = "uid://mj5nsyscjucr"
-
-[sub_resource type="Resource" id="Resource_huijd"]
-script = ExtResource("19_kas02")
-metadata/_custom_type_script = "uid://c28f7ek8vh824"
-
-[sub_resource type="Resource" id="Resource_a4rkc"]
-script = ExtResource("19_kas02")
-metadata/_custom_type_script = "uid://c28f7ek8vh824"
-
-[sub_resource type="Resource" id="Resource_vm3m4"]
-script = ExtResource("20_0qvfy")
-metadata/_custom_type_script = "uid://cebsh14pskn4b"
-
-[sub_resource type="Resource" id="Resource_1npwu"]
-script = ExtResource("18_dpes1")
-metadata/_custom_type_script = "uid://dt57u64g2m08c"
 
 [node name="WorldMp" type="Node3D" unique_id=51318643]
 script = ExtResource("1_gi28t")
@@ -241,7 +199,6 @@ transform = Transform3D(0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, 0.70710
 
 [node name="CavernosoComp" parent="Sapos/Cueva2" unique_id=383930312 instance=ExtResource("12_8vi2y")]
 transform = Transform3D(0.9659258, 0, -0.258819, 0, 1, 0, 0.258819, 0, 0.9659258, 0.42426682, -1, -0.98994064)
-rutina = Array[ExtResource("16_vm3m4")]([SubResource("Resource_5h3vw"), SubResource("Resource_c7v4w"), SubResource("Resource_130v5"), SubResource("Resource_q7soi"), SubResource("Resource_0plm0"), SubResource("Resource_huijd"), SubResource("Resource_a4rkc"), SubResource("Resource_vm3m4"), SubResource("Resource_1npwu")])
 
 [node name="Cueva3" parent="Sapos" unique_id=1636894124 instance=ExtResource("9_hd1w8")]
 transform = Transform3D(0.4999999, 0, 0.86602557, 0, 1, 0, -0.86602557, 0, 0.4999999, 24, 0, 32)

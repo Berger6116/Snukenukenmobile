@@ -43,6 +43,7 @@ func _ready() -> void:
 		camera1.current = false
 
 	_construir_interfaces_monetizacion()
+	_aplicar_arte_a_placas()
 
 	if not GestorDeDatosPjs.meta_huevos_alcanzada.is_connected(_on_meta_huevos_alcanzada):
 		GestorDeDatosPjs.meta_huevos_alcanzada.connect(_on_meta_huevos_alcanzada)
@@ -521,3 +522,57 @@ func _volver_a_menu_inicial() -> void:
 		gm.maquina_estados.change_state(gm.maquina_estados.en_menu)
 	else:
 		get_tree().change_scene_to_file("res://GM/game_managerGM.tscn")
+		
+func _aplicar_arte_a_placas() -> void:
+	var fuente: Font = load("res://Recursos/Metal Lord.otf")
+
+	# 1. Estilo de la caja metálica para el fondo de ambas placas
+	var sb_caja := StyleBoxTexture.new()
+	sb_caja.texture = load("res://art/caja.png")
+	sb_caja.texture_margin_left = 24
+	sb_caja.texture_margin_top = 42
+	sb_caja.texture_margin_right = 24
+	sb_caja.texture_margin_bottom = 20
+	sb_caja.content_margin_left = 30
+	sb_caja.content_margin_top = 28
+	sb_caja.content_margin_right = 30
+	sb_caja.content_margin_bottom = 24
+
+	for contenedor in [ui_respawn, _panel_fin_partida]:
+		if not is_instance_valid(contenedor):
+			continue
+		if contenedor is PanelContainer:
+			contenedor.add_theme_stylebox_override("panel", sb_caja)
+		for panel in contenedor.find_children("*", "PanelContainer", true, false):
+			panel.add_theme_stylebox_override("panel", sb_caja)
+
+	# 2. Fuente Metal Lord en los títulos
+	for lbl in [_lbl_titulo_muerte, _lbl_fin_titulo]:
+		if is_instance_valid(lbl):
+			lbl.add_theme_font_override("font", fuente)
+			lbl.add_theme_font_size_override("font_size", 26)
+
+	# 3. Botones con tus imágenes de piedra
+	_estilizar_boton(_btn_revivir_ad, "res://art/boton de piedra4.png", "res://art/boton3-2.png", fuente)
+	_estilizar_boton(_btn_revivir_diamantes, "res://art/boton3.png", "res://art/boton3-2.png", fuente)
+	_estilizar_boton(_btn_invitacion_powerup, "res://art/boton 2.png", "res://art/boton de piedra2-2.png", fuente)
+	_estilizar_boton(_btn_ir_fin_partida, "res://art/boton de piedra1.png", "res://art/boton de piedra1-2.png", fuente)
+
+	_estilizar_boton(_btn_ad_gratis_powerup, "res://art/boton3.png", "res://art/boton3-2.png", fuente)
+	_estilizar_boton(_btn_ad_x2_diamantes, "res://art/boton de piedra4.png", "res://art/boton3-2.png", fuente)
+	_estilizar_boton(_btn_saltar_o_menu, "res://art/boton de piedra1.png", "res://art/boton de piedra1-2.png", fuente)
+
+func _estilizar_boton(btn: Button, ruta_normal: String, ruta_hover: String, fuente: Font) -> void:
+	if not is_instance_valid(btn):
+		return
+	var sb_norm := StyleBoxTexture.new()
+	sb_norm.texture = load(ruta_normal)
+	var sb_hov := StyleBoxTexture.new()
+	sb_hov.texture = load(ruta_hover)
+
+	btn.add_theme_stylebox_override("normal", sb_norm)
+	btn.add_theme_stylebox_override("hover", sb_hov)
+	btn.add_theme_stylebox_override("pressed", sb_hov)
+	btn.add_theme_font_override("font", fuente)
+	btn.add_theme_font_size_override("font_size", 18)
+	btn.custom_minimum_size.y = 52

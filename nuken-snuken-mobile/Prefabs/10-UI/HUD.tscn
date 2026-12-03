@@ -1,22 +1,15 @@
 [gd_scene format=3 uid="uid://c2ffqq1vhcmkv"]
 
 [ext_resource type="Script" uid="uid://by4g3brvuk60j" path="res://Prefabs/10-UI/hud.gd" id="1_4mojs"]
+[ext_resource type="Texture2D" uid="uid://bmmaou3q8re6w" path="res://art/boton 2.png" id="2_exv8o"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hud"]
-content_margin_left = 18.0
-content_margin_top = 8.0
-content_margin_right = 18.0
-content_margin_bottom = 8.0
-bg_color = Color(0.08, 0.04, 0.16, 0.82)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.42, 0, 1, 0.9)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mq2a0"]
+texture = ExtResource("2_exv8o")
+modulate_color = Color(0.38039216, 0.54901963, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jnd37"]
+texture = ExtResource("2_exv8o")
+modulate_color = Color(0.3372549, 0.53333336, 1, 1)
 
 [node name="Hud" type="Control" unique_id=873896737]
 layout_mode = 3
@@ -42,7 +35,7 @@ theme_override_constants/margin_right = 24
 [node name="PanelTop" type="PanelContainer" parent="MarginTop" unique_id=873896739]
 layout_mode = 2
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_hud")
+theme_override_styles/panel = SubResource("StyleBoxTexture_mq2a0")
 
 [node name="StatsLabel" type="Label" parent="MarginTop/PanelTop" unique_id=873896740]
 layout_mode = 2
@@ -53,25 +46,26 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="PanelObjetivo" type="PanelContainer" parent="." unique_id=336488127]
+custom_minimum_size = Vector2(0, 30)
 propagate_maximum_size = false
 layout_mode = 0
-offset_left = 1076.0
-offset_top = 80.0
-offset_right = 1256.0
-offset_bottom = 130.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_hud")
+offset_left = 1029.0
+offset_top = 74.0
+offset_right = 1274.0
+offset_bottom = 209.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_jnd37")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelObjetivo" unique_id=847384766]
 layout_mode = 2
 
 [node name="TítObjetivo" type="Label" parent="PanelObjetivo/VBoxContainer" unique_id=1044222683]
 layout_mode = 2
-text = "OBJETIVO"
+text = " OBJETIVO"
 horizontal_alignment = 1
 
 [node name="ObjetivoLabel" type="Label" parent="PanelObjetivo/VBoxContainer" unique_id=539575416]
 layout_mode = 2
-horizontal_alignment = 2
+horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="DatosDeJugadores" type="Label" parent="." unique_id=726747331]

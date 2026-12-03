@@ -10,24 +10,21 @@
 [ext_resource type="Texture2D" uid="uid://dxwky27867ikl" path="res://art/boton3-2.png" id="7_en0as"]
 [ext_resource type="Texture2D" uid="uid://c40k2unyqtxp6" path="res://art/boton de piedra1-2.png" id="7_mq2a0"]
 [ext_resource type="Texture2D" uid="uid://bmmaou3q8re6w" path="res://art/boton 2.png" id="8_mq2a0"]
-[ext_resource type="Texture2D" uid="uid://b52brhq30j0gi" path="res://art/boton de piedra2-2.png" id="9_jnd37"]
 [ext_resource type="Texture2D" uid="uid://cpg8phslhdl7k" path="res://art/boton de piedra4.png" id="12_jnd37"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bg"]
 bg_color = Color(0.12, 0.05, 0.24, 0.96)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_green_card"]
-content_margin_left = 16.0
-content_margin_top = 14.0
+content_margin_left = 12.0
 content_margin_right = 16.0
-content_margin_bottom = 14.0
 bg_color = Color(0, 0.41960785, 0.078431375, 0)
 border_width_left = 3
 border_width_top = 3
 border_width_right = 3
 border_width_bottom = 3
-border_color = Color(0.2, 0.85, 0.3, 1)
-corner_radius_top_left = 14
+border_color = Color(0.2, 0.8509804, 0.3019608, 0.007843138)
+corner_radius_top_left = 9
 corner_radius_top_right = 14
 corner_radius_bottom_right = 14
 corner_radius_bottom_left = 14
@@ -45,10 +42,10 @@ texture = ExtResource("6_en0as")
 texture = ExtResource("7_mq2a0")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qac50"]
-texture = ExtResource("8_mq2a0")
+texture = ExtResource("6_swqcl")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uriso"]
-texture = ExtResource("9_jnd37")
+texture = ExtResource("7_en0as")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0qjl0"]
 texture = ExtResource("6_swqcl")
@@ -117,7 +114,8 @@ grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_bg")
 
 [node name="Fondo1" type="Sprite2D" parent="BgPanel" unique_id=1145030834]
-position = Vector2(644, 369)
+position = Vector2(640, 359)
+scale = Vector2(1.0031248, 0.9944444)
 texture = ExtResource("2_viqup")
 
 [node name="Margin" type="MarginContainer" parent="." unique_id=19001003]
@@ -125,16 +123,20 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = -31.5
+offset_right = 1.0
+offset_bottom = 44.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 36
-theme_override_constants/margin_top = 24
-theme_override_constants/margin_right = 36
-theme_override_constants/margin_bottom = 24
+theme_override_constants/margin_left = 52
+theme_override_constants/margin_top = 73
+theme_override_constants/margin_right = 33
+theme_override_constants/margin_bottom = 88
 
 [node name="MainVBox" type="VBoxContainer" parent="Margin" unique_id=19001004]
 layout_mode = 2
-theme_override_constants/separation = 14
+theme_override_constants/separation = 12
 
 [node name="HeaderHBox" type="HBoxContainer" parent="Margin/MainVBox" unique_id=19001005]
 layout_mode = 2
@@ -143,21 +145,21 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 20
 text = "PERSONALIZACIÓN DE PERSONAJE"
 
 [node name="DiamantesLabel" type="Label" parent="Margin/MainVBox/HeaderHBox" unique_id=19001007]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.3, 1, 0.5, 1)
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 26
+theme_override_font_sizes/font_size = 20
 text = "DIAMANTES: 30"
 
 [node name="GridCards" type="GridContainer" parent="Margin/MainVBox" unique_id=19001008]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/h_separation = 18
-theme_override_constants/v_separation = 14
+theme_override_constants/v_separation = 4
 columns = 2
 
 [node name="CardSkin" type="PanelContainer" parent="Margin/MainVBox/GridCards" unique_id=19001009]
@@ -168,17 +170,18 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_green_card")
 
 [node name="VBox" type="VBoxContainer" parent="Margin/MainVBox/GridCards/CardSkin" unique_id=19001010]
 layout_mode = 2
+theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Caja" type="Sprite2D" parent="Margin/MainVBox/GridCards/CardSkin/VBox" unique_id=1127252618]
-position = Vector2(279, 141.25)
-scale = Vector2(1, 1.2215686)
+position = Vector2(282.5, 152.49998)
+scale = Vector2(1.0559322, 1.3098038)
 texture = ExtResource("4_8w305")
 
 [node name="Title" type="Label" parent="Margin/MainVBox/GridCards/CardSkin/VBox" unique_id=19001011]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 text = "SKIN X DIAMANTES"
 horizontal_alignment = 1
 
@@ -197,6 +200,7 @@ color = Color(0.15, 0.45, 0.95, 1)
 [node name="InfoLabel" type="Label" parent="Margin/MainVBox/GridCards/CardSkin/VBox" unique_id=19001013]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_font_sizes/font_size = 20
 text = "Azul Clásico"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -206,9 +210,10 @@ layout_mode = 2
 alignment = 1
 
 [node name="PrevSkinBtn" type="Button" parent="Margin/MainVBox/GridCards/CardSkin/VBox/NavHBox" unique_id=19001015]
-custom_minimum_size = Vector2(0, 60)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_y356a")
 theme_override_styles/hover = SubResource("StyleBoxTexture_hxkyk")
 text = "< Anterior"
@@ -216,13 +221,15 @@ text = "< Anterior"
 [node name="NextSkinBtn" type="Button" parent="Margin/MainVBox/GridCards/CardSkin/VBox/NavHBox" unique_id=19001016]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_mk21s")
 theme_override_styles/hover = SubResource("StyleBoxTexture_ymuc5")
 text = "Siguiente >"
 
 [node name="ComprarSkinBtn" type="Button" parent="Margin/MainVBox/GridCards/CardSkin/VBox" unique_id=19001017]
-custom_minimum_size = Vector2(0, 60)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_qac50")
 theme_override_styles/hover = SubResource("StyleBoxTexture_uriso")
 text = "EQUIPAR SKIN"
@@ -234,31 +241,34 @@ size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_green_card")
 
 [node name="Caja" type="Sprite2D" parent="Margin/MainVBox/GridCards/CardVida" unique_id=2007169643]
-position = Vector2(298, 158.25)
-scale = Vector2(1, 1.2215686)
+position = Vector2(292.5, 158.49998)
+scale = Vector2(1.0355933, 1.3333333)
 texture = ExtResource("4_8w305")
 
 [node name="VBox" type="VBoxContainer" parent="Margin/MainVBox/GridCards/CardVida" unique_id=19001019]
 layout_mode = 2
+theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Title" type="Label" parent="Margin/MainVBox/GridCards/CardVida/VBox" unique_id=19001020]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 text = "VIDA MÁXIMA X DIAMANTES"
 horizontal_alignment = 1
 
 [node name="InfoLabel" type="Label" parent="Margin/MainVBox/GridCards/CardVida/VBox" unique_id=19001021]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_font_sizes/font_size = 20
 text = "Vida Máxima Actual: 100 HP"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ComprarVidaBtn" type="Button" parent="Margin/MainVBox/GridCards/CardVida/VBox" unique_id=19001022]
-custom_minimum_size = Vector2(0, 60)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_0qjl0")
 theme_override_styles/hover = SubResource("StyleBoxTexture_cw50x")
 text = "MEJORAR VIDA (15 DIAMANTES)"
@@ -271,23 +281,25 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_green_card")
 
 [node name="VBox" type="VBoxContainer" parent="Margin/MainVBox/GridCards/CardPowerUp" unique_id=19001024]
 layout_mode = 2
+theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Caja" type="Sprite2D" parent="Margin/MainVBox/GridCards/CardPowerUp/VBox" unique_id=1800854513]
-position = Vector2(274.5, 93.99999)
-scale = Vector2(1.0491526, 0.81568635)
+position = Vector2(277, 88.00001)
+scale = Vector2(1.0745761, 0.74117655)
 texture = ExtResource("4_8w305")
 
 [node name="Title" type="Label" parent="Margin/MainVBox/GridCards/CardPowerUp/VBox" unique_id=19001025]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 text = "POWERUPS X DIAMANTES"
 horizontal_alignment = 1
 
 [node name="InfoLabel" type="Label" parent="Margin/MainVBox/GridCards/CardPowerUp/VBox" unique_id=19001026]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_font_sizes/font_size = 20
 text = "Turbo Inicial"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -297,23 +309,27 @@ layout_mode = 2
 alignment = 1
 
 [node name="PrevPwBtn" type="Button" parent="Margin/MainVBox/GridCards/CardPowerUp/VBox/NavHBox" unique_id=19001028]
-custom_minimum_size = Vector2(0, 60)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_c7rq6")
 theme_override_styles/hover = SubResource("StyleBoxTexture_tsmh2")
 text = "< Anterior"
 
 [node name="NextPwBtn" type="Button" parent="Margin/MainVBox/GridCards/CardPowerUp/VBox/NavHBox" unique_id=19001029]
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_t0vb3")
 theme_override_styles/hover = SubResource("StyleBoxTexture_6c0pd")
 text = "Siguiente >"
 
 [node name="ComprarPwBtn" type="Button" parent="Margin/MainVBox/GridCards/CardPowerUp/VBox" unique_id=19001030]
-custom_minimum_size = Vector2(0, 60)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_pg4c8")
 theme_override_styles/hover = SubResource("StyleBoxTexture_rjrcq")
 text = "COMPRAR Y EQUIPAR"
@@ -325,39 +341,43 @@ size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_green_card")
 
 [node name="Caja" type="Sprite2D" parent="Margin/MainVBox/GridCards/CardDiamantes" unique_id=416385141]
-position = Vector2(288.5, 107)
-scale = Vector2(1.0491525, 0.82352936)
+position = Vector2(293, 91.499985)
+scale = Vector2(1.0338982, 0.73725486)
 texture = ExtResource("4_8w305")
 
 [node name="VBox" type="VBoxContainer" parent="Margin/MainVBox/GridCards/CardDiamantes" unique_id=19001032]
 layout_mode = 2
+theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Title" type="Label" parent="Margin/MainVBox/GridCards/CardDiamantes/VBox" unique_id=19001033]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 text = "COMPRAR DIAMANTES"
 horizontal_alignment = 1
 
 [node name="InfoLabel" type="Label" parent="Margin/MainVBox/GridCards/CardDiamantes/VBox" unique_id=19001034]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Sumá diamantes extra para desbloquear Skins, Vida y PowerUps."
+theme_override_font_sizes/font_size = 17
+text = "Sumá diamantes extras y desbloquea Skins, Vida y PowerUps."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
 [node name="AdDiamantesBtn" type="Button" parent="Margin/MainVBox/GridCards/CardDiamantes/VBox" unique_id=19001035]
-custom_minimum_size = Vector2(0, 60)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_v0qa2")
 theme_override_styles/hover = SubResource("StyleBoxTexture_l62gu")
 text = "VER ANUNCIO (+20 DIAMANTES)"
 
 [node name="PackDiamantesBtn" type="Button" parent="Margin/MainVBox/GridCards/CardDiamantes/VBox" unique_id=19001036]
-custom_minimum_size = Vector2(0, 60)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_vrthb")
 theme_override_styles/hover = SubResource("StyleBoxTexture_gosdw")
 text = "PACK TIENDA (+50 DIAMANTES)"
@@ -365,6 +385,8 @@ text = "PACK TIENDA (+50 DIAMANTES)"
 [node name="FeedbackLabel" type="Label" parent="Margin/MainVBox" unique_id=19001037]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.9, 0.35, 1)
+theme_override_constants/line_spacing = 3
+theme_override_font_sizes/font_size = 16
 text = "Seleccioná tus mejoras y presioná Continuar para iniciar el Nivel."
 horizontal_alignment = 1
 
@@ -373,20 +395,20 @@ layout_mode = 2
 theme_override_constants/separation = 20
 
 [node name="VolverBtn" type="Button" parent="Margin/MainVBox/FooterHBox" unique_id=19001039]
-custom_minimum_size = Vector2(220, 48)
+custom_minimum_size = Vector2(220, 45)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 18
+theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = SubResource("StyleBoxTexture_t3ali")
 theme_override_styles/hover = SubResource("StyleBoxTexture_c0bs7")
 text = "VOLVER A INICIO"
 
 [node name="ContinuarAdBtn" type="Button" parent="Margin/MainVBox/FooterHBox" unique_id=19001040]
-custom_minimum_size = Vector2(0, 48)
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = SubResource("StyleBoxTexture_srv0e")
 theme_override_styles/hover = SubResource("StyleBoxTexture_u08h4")
 text = "VER ANUNCIO PARA CONTINUAR  ->  PARTIDA NIVEL 1"
