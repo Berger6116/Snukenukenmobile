@@ -6,10 +6,10 @@
 
 [node name="rocadoble" unique_id=813456088 instance=ExtResource("1_kql5q")]
 
-[node name="Circle_009" parent="." index="0" unique_id=377699848]
+[node name="Circle_009" parent="." index="0" unique_id=174805319]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
 surface_material_override/0 = ExtResource("2_ifr7x")
 
-[node name="Circle_010" parent="." index="1" unique_id=1972279124]
+[node name="Circle_010" parent="." index="1" unique_id=1179441683]
 transform = Transform3D(0.12653828, 0, 0, 0, 0.12653828, 0, 0, 0, 0.12653828, 1.8110614, 0, -0.38852322)
 surface_material_override/0 = ExtResource("3_er17n")

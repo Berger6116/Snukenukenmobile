@@ -730,17 +730,17 @@ intervalo = 5.0
 [node name="CavernosoComp" parent="." unique_id=383930312 instance=ExtResource("1_82fle")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
 
-[node name="Circle_001" parent="CavernosoComp/cavernosoBody" parent_id_path=PackedInt32Array(383930312, 703141811) index="1" unique_id=1650002829]
+[node name="Circle_001" parent="CavernosoComp/cavernosoBody" parent_id_path=PackedInt32Array(383930312, 703141811) index="1" unique_id=2123419325]
 transform = Transform3D(1.9648104e-08, 0, 0.26024705, 0, 0.26024702, 0, -0.26024702, 0, 1.9648105e-08, -1.1199142, -1.1761112, 0.87197137)
 
-[node name="Circle_002" parent="CavernosoComp/cavernosoBody" parent_id_path=PackedInt32Array(383930312, 703141811) index="2" unique_id=475157041]
+[node name="Circle_002" parent="CavernosoComp/cavernosoBody" parent_id_path=PackedInt32Array(383930312, 703141811) index="2" unique_id=2040265117]
 transform = Transform3D(4.9418613e-15, 6.545693e-08, 0.8670034, -0.8670033, 6.545693e-08, 0, -6.545693e-08, -0.8670033, 6.545694e-08, 0, 0.5708895, -0.4524988)
 
-[node name="Circle_003" parent="CavernosoComp/cavernosoBody" parent_id_path=PackedInt32Array(383930312, 703141811) index="3" unique_id=21841493]
+[node name="Circle_003" parent="CavernosoComp/cavernosoBody" parent_id_path=PackedInt32Array(383930312, 703141811) index="3" unique_id=547213658]
 transform = Transform3D(-1.1062964e-08, 1.6704607e-15, 0.14653338, -2.2125928e-08, -0.1465334, -4.524802e-22, 0.1465334, -2.2125928e-08, 1.1062963e-08, -0.8264647, -0.8424213, -0.036759377)
 
-[node name="lengua" parent="CavernosoComp" index="8" unique_id=1827733580]
-transform = Transform3D(-5.9281057e-08, -4.7545684e-10, 1, -0.33982387, 1.191346, -1.1313341e-08, -1.2682396, -0.3192203, -4.371139e-08, 0, 3.6000001, -2)
+[node name="lengua" parent="CavernosoComp" index="7" unique_id=1827733580]
+transform = Transform3D(-5.9281057e-08, -4.754558e-10, 1, -0.33982387, 1.191346, -1.1313342e-08, -1.2682396, -0.3192203, -4.371139e-08, 0, 3.6000001, -2)
 
 [node name="Cueva" parent="." unique_id=290491093 instance=ExtResource("2_mvo6k")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1)

@@ -186,6 +186,18 @@ tracks/11/keys = {
 "update": 0,
 "values": [Vector3(1, 1, 1)]
 }
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Circle_013:rotation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.5707964, 0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_1iihk"]
 resource_name = "consumir"
@@ -257,10 +269,10 @@ tracks/5/path = NodePath("Circle_013:surface_material_override/0:emission")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(0, 0.3),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(0, 0.3, 0.34245628),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Color(0, 0, 0, 1), Color(0.22415516, 0.4047923, 0.14891082, 1)]
+"values": [Color(0, 0, 0, 1), Color(0.22415516, 0.4047923, 0.14891082, 1), Color(0, 0, 0, 1)]
 }
 tracks/6/type = "value"
 tracks/6/imported = false
@@ -335,16 +347,34 @@ tracks/11/keys = {
 "values": [Vector3(0.185, 0.185, 0.185), Vector3(1, 1, 1)]
 }
 
+[sub_resource type="Animation" id="Animation_1dw8d"]
+resource_name = "idle"
+length = 10.066667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Circle_013:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4.9333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-1.5707964, -6.2831855, 0), Vector3(-1.5707964, 6.2831855, 0)]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_h5bou"]
 _data = {
 &"RESET": SubResource("Animation_yqod1"),
-&"consumir": SubResource("Animation_1iihk")
+&"consumir": SubResource("Animation_1iihk"),
+&"idle": SubResource("Animation_1dw8d")
 }
 
 [node name="Huevo_Verde" unique_id=253426109 instance=ExtResource("1_qholn")]
 script = ExtResource("2_w26ws")
 
-[node name="Circle_013" parent="." index="0" unique_id=63497220]
+[node name="Circle_013" parent="." index="0" unique_id=2060936200]
 transform = Transform3D(0.24495006, 0, 0, 0, -1.0707107e-08, 0.24495006, 0, -0.24495006, -1.0707107e-08, 0, 0, 0)
 surface_material_override/0 = ExtResource("3_1dw8d")
 
@@ -358,12 +388,18 @@ transform = Transform3D(-8.424384e-09, 1.1543912, 4.3711402e-08, -0.19272745, -5
 mesh = SubResource("ArrayMesh_kdtqv")
 surface_material_override/0 = ExtResource("4_1dw8d")
 
-[node name="Circle_014" parent="." index="1" unique_id=259153807]
+[node name="Circle_014" parent="." index="1" unique_id=1814727985]
 transform = Transform3D(-0.0019547057, -0.027008759, -0.08716511, -0.0053568655, -0.087000765, 0.027077978, -0.091096275, 0.0056955735, 0.00027804697, 0, 0.7916535, 0)
 surface_material_override/0 = ExtResource("4_w26ws")
 
+[node name="Circle_017" type="MeshInstance3D" parent="Circle_014" index="0" unique_id=701779136]
+transform = Transform3D(0.011503759, 3.0919445, -0.05747231, 0.18683246, -0.19331636, -0.7941141, -0.058149394, -0.009437194, -2.5628357, 0.8427108, 13.345259, 2.7294629)
+mesh = SubResource("ArrayMesh_kdtqv")
+surface_material_override/0 = ExtResource("4_1dw8d")
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." index="2" unique_id=2048852877]
 libraries/ = SubResource("AnimationLibrary_h5bou")
+autoplay = &"idle"
 
 [node name="Label3D" type="Label3D" parent="." index="3" unique_id=261663668]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.6694925, 0)
