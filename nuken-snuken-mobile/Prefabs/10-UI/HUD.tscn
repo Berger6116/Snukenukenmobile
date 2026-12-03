@@ -9,6 +9,8 @@ modulate_color = Color(0.38039216, 0.54901963, 1, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jnd37"]
 texture = ExtResource("2_exv8o")
+expand_margin_top = 8.0
+expand_margin_bottom = 8.0
 modulate_color = Color(0.3372549, 0.53333336, 1, 1)
 
 [node name="Hud" type="Control" unique_id=873896737]
