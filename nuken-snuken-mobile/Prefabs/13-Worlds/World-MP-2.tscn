@@ -19,6 +19,11 @@
 [ext_resource type="PackedScene" uid="uid://bwmkowa3woy4r" path="res://Prefabs/13-Worlds/Maps/Map4.tscn" id="20_tl726"]
 [ext_resource type="PackedScene" uid="uid://ucwb4qwfgbxh" path="res://Prefabs/15-NPC/CavernosoCueva.tscn" id="21_pdhcf"]
 
+[sub_resource type="Environment" id="Environment_qmio2"]
+background_mode = 1
+background_color = Color(0, 0, 0.2, 1)
+ambient_light_source = 1
+
 [sub_resource type="Animation" id="Animation_tl726"]
 length = 0.001
 tracks/0/type = "value"
@@ -89,6 +94,21 @@ size = Vector2(80, 80)
 
 [node name="WorldMp" type="Node3D" unique_id=51318643]
 script = ExtResource("1_tl726")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=869952228]
+
+[node name="Map" parent="Node3D" unique_id=588045091 instance=ExtResource("20_tl726")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002, -1, -0.021)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Node3D" unique_id=1515588685]
+environment = SubResource("Environment_qmio2")
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="Node3D" unique_id=1199735950]
+transform = Transform3D(-0.2618564, 0.92600936, -0.27191514, 0.11898558, 0.31057248, 0.9430734, 0.95774406, 0.21459578, -0.19150715, -14.433901, 7.3652115, -8.789877)
+light_energy = 2.185
+directional_shadow_mode = 0
+directional_shadow_fade_start = 0.234
+directional_shadow_max_distance = 24.2
 
 [node name="Hud" parent="." unique_id=873896737 instance=ExtResource("2_pdhcf")]
 
@@ -266,22 +286,22 @@ script = ExtResource("11_5wl18")
 [node name="chicos" type="Node3D" parent="Sapos" unique_id=1817206016]
 
 [node name="CavernosoCueva2" parent="Sapos/chicos" unique_id=1183458918 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, -1, 20)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, -1.1, 20)
 intervalo = 2.2
 tipo_de_sapo = "Giratorio"
 
 [node name="CavernosoCueva" parent="Sapos/chicos" unique_id=1644780922 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, -1, -20)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, -1.2, -20)
 intervalo = 1.5
 tipo_de_sapo = "Giratorio"
 
 [node name="CavernosoCueva4" parent="Sapos/chicos" unique_id=731207622 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, -1, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, -1.1, -23)
 intervalo = 2.4
 tipo_de_sapo = "Giratorio"
 
 [node name="CavernosoCueva6" parent="Sapos/chicos" unique_id=406735236 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, -1, -1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, -1.1, -1)
 intervalo = 2.5
 
 [node name="CavernosoCueva7" parent="Sapos/chicos" unique_id=894980560 instance=ExtResource("21_pdhcf")]
@@ -289,28 +309,28 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -1, -1)
 intervalo = 1.8
 
 [node name="CavernosoCueva9" parent="Sapos/chicos" unique_id=1978544194 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, -1, 18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, -0.8, 18)
 intervalo = 2.1
 tipo_de_sapo = "Giratorio"
 
 [node name="Grandes" type="Node3D" parent="Sapos" unique_id=1096822488]
 
 [node name="CavernosoCueva5" parent="Sapos/Grandes" unique_id=173980036 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0, -3, 14)
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0, -1.9, 14)
 intervalo = 4.5
 
 [node name="CavernosoCueva10" parent="Sapos/Grandes" unique_id=1315489002 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0, -3, -18)
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 0, -1.9, -18)
 intervalo = 5.1
 
 [node name="Medianos" type="Node3D" parent="Sapos" unique_id=1982579858]
 
 [node name="CavernosoCueva11" parent="Sapos/Medianos" unique_id=1229148638 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 27, -1, -0.5)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 27, -1.6, -0.5)
 intervalo = 3.2
 
 [node name="CavernosoCueva12" parent="Sapos/Medianos" unique_id=426134550 instance=ExtResource("21_pdhcf")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -27, -1, -2.4)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -27, -1.5, -2.4)
 intervalo = 2.8
 
 [node name="Trampas" type="Node3D" parent="." unique_id=145056067]
@@ -426,10 +446,6 @@ danio = 5
 [node name="Trampa16" parent="Trampas" unique_id=616088999 instance=ExtResource("19_mh4jy")]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 30.992893, 0, 27.707108)
 danio = 5
-
-[node name="Map" parent="." unique_id=588045091 instance=ExtResource("20_tl726")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
-metadata/_edit_lock_ = true
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1967678520]
 transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 16, 38)

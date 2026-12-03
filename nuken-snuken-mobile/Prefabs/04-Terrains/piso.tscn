@@ -3,11 +3,12 @@
 [ext_resource type="PackedScene" uid="uid://c1gw3ywa5me4k" path="res://Models/Escenario/UvOK/Piso.glb" id="1_73ake"]
 [ext_resource type="Material" uid="uid://bh5b2570u8igi" path="res://Materials/TIERRA1.tres" id="2_6nqpu"]
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_2k5k7"]
+[sub_resource type="BoxMesh" id="BoxMesh_bsbiv"]
+size = Vector3(4, 0.07486572, 4)
 
 [node name="Piso" unique_id=2027067076 instance=ExtResource("1_73ake")]
 
 [node name="Plane" parent="." index="0" unique_id=1302669852]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
-mesh = SubResource("PlaneMesh_2k5k7")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("BoxMesh_bsbiv")
 surface_material_override/0 = ExtResource("2_6nqpu")

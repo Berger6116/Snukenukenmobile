@@ -4,4 +4,4 @@
 albedo_color = Color(0.22745098, 0.32941177, 1, 1)
 emission_enabled = true
 emission = Color(0.22745098, 0.32941177, 1, 1)
-emission_energy_multiplier = 4.67
+emission_energy_multiplier = 0.0
